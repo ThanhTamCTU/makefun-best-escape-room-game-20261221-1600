@@ -1,0 +1,6 @@
+[
+  { "name": "1-the-room.png", "query": "?shot=room&seed=7" },
+  { "name": "2-the-keypad.png", "query": "?shot=keypad&seed=7" },
+  { "name": "3-the-star-chart.png", "query": "?shot=chart&seed=7" },
+  { "name": "4-the-escape.png", "query": "?shot=escape&seed=7" }
+]
